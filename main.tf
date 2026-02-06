@@ -2,9 +2,9 @@
 
 resource "aws_instance" "runner" {
   ami           = local.ami_id
-  instance_type = "t3.small"
+  instance_type = "t2.small"
   vpc_security_group_ids = [aws_security_group.main.id]
-  subnet_id = "subnet-06096b42809a520b7" #replace your Subnet
+  subnet_id = "subnet-0dc0167d280315796" #replace your Subnet
 
   # need more for terraform
   root_block_device {
